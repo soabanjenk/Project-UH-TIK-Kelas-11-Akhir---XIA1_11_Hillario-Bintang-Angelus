@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bintang's Website Report</title>
+
+  <style>
+
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body{
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #0f172a;
+      color: white;
+    }
+
+    header{
+      background: linear-gradient(to right, #1e293b, #0f172a);
+      text-align: center;
+      padding: 40px;
+      border-bottom: 3px solid #38bdf8;
+    }
+
+    header h1{
+      color: #38bdf8;
+      font-size: 45px;
+      margin-bottom: 10px;
+    }
+
+    header h2{
+      margin-bottom: 5px;
+    }
+
+    .container{
+      width: 90%;
+      margin: auto;
+      padding: 30px 0;
+    }
+
+    .section{
+      background-color: #1e293b;
+      padding: 25px;
+      border-radius: 15px;
+      margin-bottom: 30px;
+    }
+
+    .section h2{
+      color: #38bdf8;
+      margin-bottom: 20px;
+    }
+
+    .profile{
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .profile img{
+      width: 260px;
+      border-radius: 15px;
+      border: 4px solid #38bdf8;
+    }
+
+    .bio{
+      font-size: 18px;
+      line-height: 2;
+    }
+
+    table{
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+
+    table, th, td{
+      border: 1px solid #94a3b8;
+    }
+
+    th{
+      background-color: #38bdf8;
+      color: black;
+    }
+
+    th, td{
+      padding: 12px;
+      text-align: center;
+    }
+
+    .project-container{
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .project{
+      background-color: #334155;
+      width: 300px;
+      padding: 20px;
+      border-radius: 15px;
+      transition: 0.3s;
+    }
+
+    .project:hover{
+      transform: translateY(-5px);
+    }
+
+    .project h3{
+      color: #38bdf8;
+      margin-bottom: 10px;
+    }
+
+    .btn{
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 18px;
+      background-color: #38bdf8;
+      color: black;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: bold;
+    }
+
+    .btn:hover{
+      background-color: #0ea5e9;
+      color: white;
+    }
+
+    footer{
+      text-align: center;
+      padding: 20px;
+      background-color: #020617;
+      color: #94a3b8;
+    }
+
+    @media(max-width:768px){
+
+      .profile{
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .project-container{
+        flex-direction: column;
+        align-items: center;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header>
+
+    <h1>Bintang's Website Report</h1>
+
+    <h2>Mata Pelajaran Informatika</h2>
+
+    <p>XIA1 - Kolese Kanisius</p>
+
+  </header>
+
+  <div class="container">
+
+    <!-- Biodata -->
+
+    <div class="section">
+
+      <h2>Biodata Siswa</h2>
+
+      <div class="profile">
+
+        <img src="abcdefg.jpeg" alt="Foto Profile">
+
+        <div class="bio">
+
+          Nama : Hillario Bintang Angelus <br>
+
+          Kelas : XIA1 <br>
+
+          Sekolah : Kolese Kanisius <br>
+
+          Hobi : Piano, Basket <br>
+
+          Cita-cita : Conductor
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Deskripsi -->
+
+    <div class="section">
+
+      <h2>Deskripsi Singkat</h2>
+
+      <p>
+        Saya adalah siswa XIA1 Kolese Kanisius yang sangat tertarik dengan dunia musik, terutama piano, orchestra, dan choir. Saya senang memainkan piano dan mengikuti berbagai hal yang berhubungan dengan musik. Selain itu, saya juga suka bermain basket karena menurut saya basket melatih kerja sama dan kekompakan tim.
+      </p>
+
+      <br>
+
+      <p>
+        Saya memiliki cita-cita untuk menjadi seorang conductor orchestra atau choir profesional dan suatu hari nanti ingin memiliki orchestra dan choir yang dikenal secara mendunia. Saya merasa senang ketika bekerja dalam kelompok karena saya bisa belajar bekerja sama dengan teman-teman dan saling membantu menyelesaikan tugas.
+      </p>
+
+      <br>
+
+      <p>
+        Dalam pelajaran Informatika, saya menjadi lebih memahami coding, terutama HTML dan CSS. Saya merasa coding website saat ini lebih menyenangkan dan tidak sesulit ketika SMP dulu saat harus belajar coding Arduino. Saya juga jadi lebih tertarik untuk belajar web development karena bisa membuat tampilan website yang menarik dan kreatif.
+      </p>
+
+    </div>
+
+    <!-- Tabel Nilai -->
+
+    <div class="section">
+
+      <h2>Daftar Nilai Semester</h2>
+
+      <table>
+
+        <tr>
+          <th>No</th>
+          <th>Materi</th>
+          <th>Nilai</th>
+        </tr>
+
+        <tr>
+          <td>1</td>
+          <td>Analisis Website</td>
+          <td>100</td>
+        </tr>
+
+        <tr>
+          <td>2</td>
+          <td>Revisi Kesalahan Code</td>
+          <td>100</td>
+        </tr>
+
+        <tr>
+          <td>3</td>
+          <td>Website (Table, List, Form)</td>
+          <td>90</td>
+        </tr>
+
+        <tr>
+          <td>4</td>
+          <td>Web Development</td>
+          <td>95</td>
+        </tr>
+
+        <tr>
+          <td>5</td>
+          <td>Rangkuman Materi</td>
+          <td>100</td>
+        </tr>
+
+      </table>
+
+    </div>
+
+    <!-- Project -->
+
+    <div class="section">
+
+      <h2>Project Website</h2>
+
+      <div class="project-container">
+
+        <div class="project">
+
+          <h3>Project Biodata</h3>
+
+          <p>
+            Website biodata siswa menggunakan HTML dan Bootstrap yang berisi data diri, kepribadian, dan hobi.
+          </p>
+
+          <a href="Project 1 - UH Terakhir TIK.html" class="btn">Lihat Project</a>
+
+        </div>
+
+        <div class="project">
+
+          <h3>Project Orchestra Poster</h3>
+
+          <p>
+            Website poster orchestra menggunakan HTML dan CSS dengan tema konser orchestra internasional.
+          </p>
+
+          <a href="Project 2 - UH Terakrhi TIK.html" class="btn">Lihat Project</a>
+
+        </div>
+
+        <div class="project">
+
+          <h3>Project Website TIK</h3>
+
+          <p>
+            Website informatika yang berisi online shop lazada menggunakan HTML dan CSS.
+          </p>
+
+          <a href="Project 3 - UH terakhir TIK.html" class="btn">Lihat Project</a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <footer>
+
+    © 2026 Hillario Bintang Angelus | TIK XIA1
+
+  </footer>
+
+  <script>
+
+    alert("Welcome in Bintang's card report!");
+
+    console.log("Website berhasil dijalankan!");
+
+  </script>
+
+</body>
+</html>
